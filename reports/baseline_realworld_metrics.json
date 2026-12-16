@@ -1,0 +1,9 @@
+{
+  "model": "tfidf_logreg",
+  "split": "realworld_150",
+  "accuracy": 0.5704,
+  "macro_f1": 0.5475,
+  "avg_conf_right": 0.5727,
+  "avg_conf_wrong": 0.2819,
+  "avg_conf_out_of_scope": 0.2011
+}

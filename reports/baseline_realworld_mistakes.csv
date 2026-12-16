@@ -1,0 +1,59 @@
+text,intent,pred,confidence
+how do i cancle my oder before it ships,cancel_order,recover_password,0.16564085783562213
+"changed my mind about the headphones, can you stop the order?",cancel_order,recover_password,0.11826618496027286
+"I ordered 2 but need 3, can you update my order",change_order,change_shipping_address,0.13971036846349968
+need to change the size on my order from M to L asap,change_order,edit_account,0.3971923432320081
+"pls edit my order, wrong colour selected",change_order,edit_account,0.3353562640207002
+where is my package,track_order,delivery_period,0.20748659044220963
+can you tell me the status of my order,track_order,track_refund,0.26236479161506726
+"my parcel was supposed to come yesterday, any update?",track_order,change_shipping_address,0.12567483461735043
+mera order kahan tak pahuncha?,track_order,cancel_order,0.34050317034562466
+will I be charged if I cancel my order?,check_cancellation_fee,cancel_order,0.24980880394852692
+is there a penalty for cancelling,check_cancellation_fee,review,0.15495071223542742
+how much does it cost to cancel a purchase,check_cancellation_fee,cancel_order,0.5650073657278996
+if i cancel now do i lose money?,check_cancellation_fee,get_refund,0.392164581925957
+I don't understand the charges on my invoice,check_invoice,edit_account,0.2564160448851081
+please email me a copy of the invoice for my last order,get_invoice,check_invoice,0.21902259972980936
+need a bill for my purchase for office reimbursement,get_invoice,check_invoice,0.29358368724947376
+can i get a GST invoice for order 66410,get_invoice,change_order,0.2931242431740441
+can I pay with paypal,check_payment_methods,payment_issue,0.1544249561605283
+is cash on delivery available,check_payment_methods,edit_account,0.4195741829741606
+can i use a credit card from another country to pay,check_payment_methods,switch_account,0.2805233898878244
+I was charged twice for my order,payment_issue,create_account,0.09287784950154805
+my payment failed but money got deducted from my account,payment_issue,recover_password,0.1858726623003479
+"card keeps getting declined at checkout, what's wrong",payment_issue,get_invoice,0.09413372388065656
+"I never ordered this, why is money gone from my card?",payment_issue,get_refund,0.1892632524032336
+can I return something after 30 days and still get money back,check_refund_policy,get_refund,0.6123076565190687
+do you give refunds on sale items?,check_refund_policy,edit_account,0.1870842727966736
+how many days do I have to ask for a refund,check_refund_policy,get_refund,0.6246271019641464
+are refunds possible if I already opened the box,check_refund_policy,track_refund,0.15210541261113109
+"the jacket arrived torn, I want a full refund",get_refund,track_refund,0.4121073261430817
+"i want a refund for order 52318, it never worked",get_refund,cancel_order,0.3405147136313086
+"paisa wapas chahiye, product kharab nikla",get_refund,place_order,0.771142811246929
+"I returned the item 10 days ago, when will the refund hit my account",track_refund,delivery_period,0.2537099259377443
+any update on my refund?,track_refund,edit_account,0.5388505547924887
+how do i sign up,create_account,registration_problems,0.7052037163640679
+"I don't want to use your service anymore, remove my profile",delete_account,switch_account,0.2147658100542418
+deactivate my account pls,delete_account,recover_password,0.4811789738901028
+"want to get rid of my account, how?",delete_account,get_refund,0.23322194951393715
+"I can't register, it says email already in use",registration_problems,switch_account,0.1256794934117832
+never got the verification code while creating my account,registration_problems,create_account,0.2553410009348305
+"I have two accounts, how do I switch between them",switch_account,create_account,0.1300807694737802
+upgrade my account to gold,switch_account,edit_account,0.20700764986559717
+can i ship my order to my office instead of home,change_shipping_address,recover_password,0.10907827587374866
+can i add my parents' address as a second address,set_up_shipping_address,change_shipping_address,0.8468356344016955
+is same day delivery available in Mumbai,delivery_options,set_up_shipping_address,0.16388642511784723
+how long does delivery take,delivery_period,check_refund_policy,0.28859412855233657
+how many days for shipping to Pune,delivery_period,delivery_options,0.2717110538979385
+whats the usual delivery time for international orders,delivery_period,delivery_options,0.16634481232236867
+will it reach before Friday if I buy now?,delivery_period,place_order,0.2275699378755307
+"your service is terrible, nobody ever replies",complaint,contact_customer_service,0.12569651865737913
+"worst shopping experience ever, totally disappointed",complaint,place_order,0.15042899553435823
+I'm very unhappy with how my issue was handled,complaint,registration_problems,0.10585238241387898
+"the product quality has gone really bad, I want to complain",complaint,place_order,0.13461884531831034
+what's the email for your help team,contact_customer_service,review,0.36616403156264987
+"stop sending bot replies, get me a human",contact_human_agent,get_invoice,0.11426670725575203
+want to rate my recent purchase,review,place_order,0.10659432286094092
+stop sending me promotional mails please,newsletter_subscription,review,0.12118540857360212
+I want to get the weekly deals email,newsletter_subscription,get_invoice,0.7718954992742313
+"too many marketing emails, how do I opt out",newsletter_subscription,place_order,0.1034621396428653
