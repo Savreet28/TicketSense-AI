@@ -1,0 +1,151 @@
+text,intent
+"cancel my order pls, ordered the wrong size",cancel_order
+"I don't need the shoes anymore, please cancel order 58213",cancel_order
+"how do i cancle my oder before it ships",cancel_order
+"changed my mind about the headphones, can you stop the order?",cancel_order
+"mera order cancel kar do please",cancel_order
+"can I swap the blue shirt in my order for a black one",change_order
+"I ordered 2 but need 3, can you update my order",change_order
+"need to change the size on my order from M to L asap",change_order
+"is it too late to add one more item to order 77120?",change_order
+"pls edit my order, wrong colour selected",change_order
+"I want to buy the wireless earbuds, how do I order them",place_order
+"can i place an order over the phone?",place_order
+"looking to purchase 10 notebooks for my office",place_order
+"how do i buy something on your site, never done it before",place_order
+"i'd like to order the grey sofa please",place_order
+"where is my package",track_order
+"order 48213 hasn't arrived yet, where is it?",track_order
+"can you tell me the status of my order",track_order
+"my parcel was supposed to come yesterday, any update?",track_order
+"mera order kahan tak pahuncha?",track_order
+"will I be charged if I cancel my order?",check_cancellation_fee
+"is there a penalty for cancelling",check_cancellation_fee
+"how much does it cost to cancel a purchase",check_cancellation_fee
+"do you guys charge anything for cancellations",check_cancellation_fee
+"if i cancel now do i lose money?",check_cancellation_fee
+"I don't understand the charges on my invoice",check_invoice
+"can you explain why my bill shows an extra fee",check_invoice
+"where can I see my invoice from last month",check_invoice
+"the amount on invoice 30091 looks wrong, can you check it",check_invoice
+"want to look at my invoices online, where do I find them",check_invoice
+"please email me a copy of the invoice for my last order",get_invoice
+"need a bill for my purchase for office reimbursement",get_invoice
+"can i get a GST invoice for order 66410",get_invoice
+"send me the receipt pdf please",get_invoice
+"I lost my invoice, can you send it again?",get_invoice
+"do you accept UPI?",check_payment_methods
+"can I pay with paypal",check_payment_methods
+"what payment options do you have",check_payment_methods
+"is cash on delivery available",check_payment_methods
+"can i use a credit card from another country to pay",check_payment_methods
+"I was charged twice for my order",payment_issue
+"my payment failed but money got deducted from my account",payment_issue
+"card keeps getting declined at checkout, what's wrong",payment_issue
+"I never ordered this, why is money gone from my card?",payment_issue
+"payment stuck on processing for an hour, help",payment_issue
+"what's your refund policy",check_refund_policy
+"can I return something after 30 days and still get money back",check_refund_policy
+"do you give refunds on sale items?",check_refund_policy
+"how many days do I have to ask for a refund",check_refund_policy
+"are refunds possible if I already opened the box",check_refund_policy
+"how do I get my money back for a broken item",get_refund
+"the jacket arrived torn, I want a full refund",get_refund
+"i want a refund for order 52318, it never worked",get_refund
+"please return my money, product was nothing like the photos",get_refund
+"paisa wapas chahiye, product kharab nikla",get_refund
+"WHERE IS MY REFUND its been 3 weeks!!!",track_refund
+"I returned the item 10 days ago, when will the refund hit my account",track_refund
+"any update on my refund?",track_refund
+"refund status shows pending forever, what's going on",track_refund
+"you said the refund was approved but I still don't see the money",track_refund
+"how do i sign up",create_account
+"I want to make a new account",create_account
+"can I create an account with my google email",create_account
+"new here, want to register",create_account
+"help me open an account please",create_account
+"please delete my account and all my data",delete_account
+"how do I close my account permanently",delete_account
+"I don't want to use your service anymore, remove my profile",delete_account
+"deactivate my account pls",delete_account
+"want to get rid of my account, how?",delete_account
+"how do I change the email on my account",edit_account
+"need to update my phone number in my profile",edit_account
+"my name is spelled wrong on my account, can I fix it",edit_account
+"want to edit my profile details",edit_account
+"where do i update my personal info",edit_account
+"forgot my password, can't log in",recover_password
+"how do I reset my password",recover_password
+"password reset link isn't coming to my email",recover_password
+"locked out of my account, don't remember the password",recover_password
+"i need a new password",recover_password
+"sign up page keeps showing an error",registration_problems
+"I can't register, it says email already in use",registration_problems
+"never got the verification code while creating my account",registration_problems
+"registration form won't submit, tried 5 times",registration_problems
+"having trouble signing up on the app",registration_problems
+"how do i switch to a business account",switch_account
+"can I move my free account to the premium one",switch_account
+"I have two accounts, how do I switch between them",switch_account
+"want to change my account type to standard",switch_account
+"upgrade my account to gold",switch_account
+"I moved, need to change the delivery address on my order",change_shipping_address
+"wrong address on order 39104, please update it",change_shipping_address
+"can i ship my order to my office instead of home",change_shipping_address
+"how do I change my shipping address",change_shipping_address
+"please change the address, I typed the wrong pincode",change_shipping_address
+"how do i add a new delivery address",set_up_shipping_address
+"want to save another shipping address in my account",set_up_shipping_address
+"I need to set up an address for shipping",set_up_shipping_address
+"can i add my parents' address as a second address",set_up_shipping_address
+"where do I enter my shipping address for the first time",set_up_shipping_address
+"do you have express shipping?",delivery_options
+"what delivery options are there",delivery_options
+"can I pick up my order from a store instead",delivery_options
+"is same day delivery available in Mumbai",delivery_options
+"what shipping methods do you offer",delivery_options
+"how long does delivery take",delivery_period
+"if i order today when will it arrive",delivery_period
+"how many days for shipping to Pune",delivery_period
+"whats the usual delivery time for international orders",delivery_period
+"will it reach before Friday if I buy now?",delivery_period
+"your service is terrible, nobody ever replies",complaint
+"I want to file a complaint about the delivery guy, he was rude",complaint
+"worst shopping experience ever, totally disappointed",complaint
+"I'm very unhappy with how my issue was handled",complaint
+"the product quality has gone really bad, I want to complain",complaint
+"what are your customer support hours",contact_customer_service
+"how can i contact customer service",contact_customer_service
+"is there a phone number for support",contact_customer_service
+"what's the email for your help team",contact_customer_service
+"how do I reach your support team",contact_customer_service
+"i want to talk to a real person",contact_human_agent
+"stop sending bot replies, get me a human",contact_human_agent
+"can I speak to an agent please",contact_human_agent
+"connect me to a live representative",contact_human_agent
+"is there an actual human I can chat with",contact_human_agent
+"I want to leave a review for the blender I bought",review
+"how can I give feedback about your app",review
+"loved the service, where can I write a review",review
+"want to rate my recent purchase",review
+"where do i submit feedback",review
+"unsubscribe me from your emails",newsletter_subscription
+"how do I sign up for your newsletter",newsletter_subscription
+"stop sending me promotional mails please",newsletter_subscription
+"I want to get the weekly deals email",newsletter_subscription
+"too many marketing emails, how do I opt out",newsletter_subscription
+"whats the weather in delhi today",out_of_scope
+"tell me a joke",out_of_scope
+"who won the cricket match yesterday",out_of_scope
+"what's 25 times 4",out_of_scope
+"recommend a good movie to watch tonight",out_of_scope
+"how do I cook pasta",out_of_scope
+"translate hello into french",out_of_scope
+"what time is it in London",out_of_scope
+"write me a poem about the sea",out_of_scope
+"what's the capital of australia",out_of_scope
+"how to lose weight fast",out_of_scope
+"can you help me with my maths homework",out_of_scope
+"what is the meaning of life",out_of_scope
+"set an alarm for 7am",out_of_scope
+"who is the prime minister of india",out_of_scope
