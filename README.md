@@ -1,6 +1,6 @@
 # 🎫 TicketSense AI: Customer Support Ticket Triage
 
-**Live demo:** https://ticketsense-ai.streamlit.app
+**Live demo:** https://ticketsense-triage.streamlit.app
 **Model:** https://huggingface.co/savreet28/ticketsense-distilbert
 
 Automatically sorts customer-support messages: **intent → team → urgency**. Tickets the model
