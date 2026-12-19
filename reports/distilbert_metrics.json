@@ -1,0 +1,7 @@
+{
+  "model": "distilbert-base-uncased (fine-tuned)",
+  "val_accuracy": 0.9957,
+  "val_macro_f1": 0.9951,
+  "test_accuracy": 0.9962,
+  "test_macro_f1": 0.9962
+}

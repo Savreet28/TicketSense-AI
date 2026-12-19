@@ -5,3 +5,4 @@ data/raw/
 data/processed/
 models/
 .DS_Store
+checkpoints/

@@ -3,3 +3,6 @@ scikit-learn
 matplotlib
 datasets
 jupyter
+torch
+transformers
+accelerate
