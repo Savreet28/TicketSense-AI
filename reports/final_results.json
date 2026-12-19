@@ -1,0 +1,10 @@
+{
+  "test_set": "data/realworld/realworld_test.csv (150 msgs, frozen)",
+  "baseline_accuracy": 0.5704,
+  "distilbert_accuracy": 0.6889,
+  "distilbert_macro_f1": 0.6892,
+  "threshold": 0.8,
+  "auto_routed_share": 0.4889,
+  "auto_routed_accuracy": 0.8788,
+  "off_topic_sent_to_human": 0.9333
+}

@@ -24,12 +24,13 @@ class DistilBertPredictor:
         self.model = AutoModelForSequenceClassification.from_pretrained(path)
         self.model.eval()   # switch off training-only behaviour (dropout)
 
-    def predict(self, texts):
+    def predict(self, texts, temperature=1.0):
         enc = self.tokenizer(
             [clean_text(t) for t in texts],
             truncation=True, max_length=64, padding=True, return_tensors="pt",
         )
         with torch.no_grad():   # no learning here, so skip gradient tracking (faster)
-            probs = torch.softmax(self.model(**enc).logits, dim=-1).numpy()
+            logits = self.model(**enc).logits / temperature   # temperature scaling (calibration)
+            probs = torch.softmax(logits, dim=-1).numpy()
         intents = [self.model.config.id2label[i] for i in probs.argmax(axis=1)]
         return intents, probs.max(axis=1)
