@@ -1,0 +1,44 @@
+text,intent,pred,confidence
+how many days do I have to ask for a refund,check_refund_policy,get_refund,0.9987583
+want to save another shipping address in my account,set_up_shipping_address,change_shipping_address,0.9987036
+can I return something after 30 days and still get money back,check_refund_policy,get_refund,0.9975902
+where is my package,track_order,delivery_period,0.99750984
+how much does it cost to cancel a purchase,check_cancellation_fee,cancel_order,0.9961946
+can i add my parents' address as a second address,set_up_shipping_address,change_shipping_address,0.99476105
+"paisa wapas chahiye, product kharab nikla",get_refund,place_order,0.99366885
+will I be charged if I cancel my order?,check_cancellation_fee,cancel_order,0.9932835
+"my parcel was supposed to come yesterday, any update?",track_order,delivery_period,0.99126524
+"new here, want to register",create_account,registration_problems,0.99028474
+stop sending me promotional mails please,newsletter_subscription,review,0.9899642
+can you explain why my bill shows an extra fee,check_invoice,check_cancellation_fee,0.9870508
+need to update my phone number in my profile,edit_account,change_shipping_address,0.97684866
+is cash on delivery available,check_payment_methods,delivery_options,0.9689633
+having trouble signing up on the app,registration_problems,edit_account,0.94175094
+never got the verification code while creating my account,registration_problems,create_account,0.9332649
+how do i sign up,create_account,registration_problems,0.92458975
+deactivate my account pls,delete_account,recover_password,0.9071207
+"too many marketing emails, how do I opt out",newsletter_subscription,review,0.89023495
+"card keeps getting declined at checkout, what's wrong",payment_issue,registration_problems,0.8734317
+need a bill for my purchase for office reimbursement,get_invoice,check_refund_policy,0.86750424
+"changed my mind about the headphones, can you stop the order?",cancel_order,recover_password,0.8585819
+"i want a refund for order 52318, it never worked",get_refund,cancel_order,0.84480757
+"your service is terrible, nobody ever replies",complaint,review,0.7998852
+if i cancel now do i lose money?,check_cancellation_fee,cancel_order,0.79466146
+"the product quality has gone really bad, I want to complain",complaint,review,0.78303474
+how many days for shipping to Pune,delivery_period,delivery_options,0.7615398
+can I pick up my order from a store instead,delivery_options,delivery_period,0.731705
+I'm very unhappy with how my issue was handled,complaint,registration_problems,0.71947324
+I was charged twice for my order,payment_issue,complaint,0.6934634
+how do i cancle my oder before it ships,cancel_order,delivery_period,0.62875503
+can i ship my order to my office instead of home,change_shipping_address,set_up_shipping_address,0.61465764
+"I never ordered this, why is money gone from my card?",payment_issue,get_refund,0.60543907
+I don't understand the charges on my invoice,check_invoice,check_refund_policy,0.58186144
+"I returned the item 10 days ago, when will the refund hit my account",track_refund,delivery_period,0.54192924
+"worst shopping experience ever, totally disappointed",complaint,review,0.5097333
+"stop sending bot replies, get me a human",contact_human_agent,review,0.50124437
+do you give refunds on sale items?,check_refund_policy,place_order,0.4688293
+"I can't register, it says email already in use",registration_problems,set_up_shipping_address,0.46431231
+want to rate my recent purchase,review,track_order,0.45577925
+mera order kahan tak pahuncha?,track_order,place_order,0.39389464
+"I want to buy the wireless earbuds, how do I order them",place_order,recover_password,0.3254547
+"please return my money, product was nothing like the photos",get_refund,delivery_period,0.28011

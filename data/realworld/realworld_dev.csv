@@ -1,0 +1,97 @@
+text,intent
+"please cancel the order I placed this morning",cancel_order
+"i don't want order 81942 anymore, cancel it",cancel_order
+"how to cancel an order on the app?",cancel_order
+"I want to change the quantity in my order",change_order
+"can i replace one item in my order with something else",change_order
+"made a mistake in my order, need to fix the colour",change_order
+"how can I order this laptop bag",place_order
+"i want to buy 2 of these mugs",place_order
+"is it possible to order in bulk for a wedding",place_order
+"has my order shipped yet?",track_order
+"tracking for order 50217 isn't updating",track_order
+"i need to know where my delivery is",track_order
+"is cancelling free?",check_cancellation_fee
+"what's the fee if I cancel after shipping",check_cancellation_fee
+"do I have to pay something to cancel my order",check_cancellation_fee
+"can I check my past invoices",check_invoice
+"there's a charge on my invoice I don't recognise",check_invoice
+"how do I view the invoice for my last purchase",check_invoice
+"I need an invoice for tax purposes",get_invoice
+"can you send me the bill for order 72045",get_invoice
+"download invoice option is not there, please mail it",get_invoice
+"do you take debit cards?",check_payment_methods
+"which wallets can I pay with",check_payment_methods
+"can I pay in EMI",check_payment_methods
+"my UPI payment went through but order shows unpaid",payment_issue
+"got an error during payment and the amount was taken",payment_issue
+"why was my card charged two times",payment_issue
+"what are the conditions for getting a refund",check_refund_policy
+"is shipping cost refunded if I return an item",check_refund_policy
+"do digital products have refunds",check_refund_policy
+"I'd like my money back for the damaged phone case",get_refund
+"want to return this and get refunded",get_refund
+"refund me please, wrong item delivered",get_refund
+"how long until my refund shows up",track_refund
+"refund was initiated last week, no money yet",track_refund
+"can you check the status of my refund request",track_refund
+"how can I register on your website",create_account
+"i'd like to create a profile",create_account
+"steps to make an account?",create_account
+"I want my account removed",delete_account
+"please close my profile, I'm leaving",delete_account
+"how to permanently delete my user account",delete_account
+"change my username please",edit_account
+"I need to update my date of birth in my profile",edit_account
+"how do I edit my account information",edit_account
+"can't remember my login password",recover_password
+"reset password please",recover_password
+"I need help getting back into my account, forgot the password",recover_password
+"the signup button doesn't do anything",registration_problems
+"getting an error when I try to create an account",registration_problems
+"OTP never arrives when I register",registration_problems
+"how to change from personal to business account",switch_account
+"I want to move to the premium account type",switch_account
+"switch me to the basic account",switch_account
+"need to update the delivery address for my order",change_shipping_address
+"can you send my order to a different address",change_shipping_address
+"I entered an old address, please change it",change_shipping_address
+"how do I set a shipping address",set_up_shipping_address
+"add a new address to my account for deliveries",set_up_shipping_address
+"I want to save my work address for shipping",set_up_shipping_address
+"what are the shipping choices",delivery_options
+"do you deliver on weekends",delivery_options
+"can I get my order delivered overnight",delivery_options
+"how fast is shipping",delivery_period
+"how many days to deliver to Chennai",delivery_period
+"what's the expected delivery time",delivery_period
+"I'm really disappointed with your customer service",complaint
+"I want to raise a complaint about a faulty product",complaint
+"this is unacceptable, my issue is still not resolved",complaint
+"how can I get in touch with support",contact_customer_service
+"what's your customer care number",contact_customer_service
+"is your support available on Sundays",contact_customer_service
+"let me talk to a human please",contact_human_agent
+"transfer me to a real agent",contact_human_agent
+"I don't want a chatbot, I want a person",contact_human_agent
+"I'd like to write a review of my purchase",review
+"where can I leave a rating",review
+"want to share feedback about my order experience",review
+"how do I subscribe to your mailing list",newsletter_subscription
+"please remove me from the newsletter",newsletter_subscription
+"I want to receive offers by email",newsletter_subscription
+"what's the score of the football game",out_of_scope
+"tell me something interesting",out_of_scope
+"how tall is mount everest",out_of_scope
+"play some music",out_of_scope
+"what should I eat for dinner",out_of_scope
+"how do I fix my wifi",out_of_scope
+"give me a fun fact about cats",out_of_scope
+"what's 100 divided by 7",out_of_scope
+"book me a cab to the airport",out_of_scope
+"who invented the telephone",out_of_scope
+"how is the weather tomorrow in Mumbai",out_of_scope
+"what day is it today",out_of_scope
+"recommend a good book",out_of_scope
+"how do I learn python",out_of_scope
+"say hello in spanish",out_of_scope
